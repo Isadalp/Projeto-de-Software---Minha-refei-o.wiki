@@ -1,5 +1,12 @@
-Bem vindo ao Wiki de projeto Minha Refeição - Assinatura de marmitas
+Bem vindo ao Wiki de Projeto de Software: Minha Refeição - Assinatura de marmitas
 
 **Integrantes:**
 Isabele Dal Pogetto Costa - 10721328
 
+## Índice
+
+## Entrega 1
+
+- [[Sequência de Telas]]
+- [[Classes Candidatas]]
+- [[Diagrama de Classes de Domínio]]
