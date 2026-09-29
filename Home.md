@@ -9,9 +9,7 @@ Isabele Dal Pogetto Costa - 10721328
 
 - [[Sequência de Telas]]
 - [[Classes Candidatas]]
-- [[Diagrama de Classes de Domínio]]
 
 ## Entrega 2
 
-- [[Diagrama de Sequência]]
-- [[Diagrama de Classes de Projeto]]
+- [[Diagrama de Classes de Domínio]]
